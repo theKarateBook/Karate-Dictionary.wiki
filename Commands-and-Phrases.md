@@ -1,6 +1,4 @@
-# Commands and Phrases
-
-### Beginner terms (~juunikyuu-hakkyuu)
+## Beginner terms
 Terms that are critical for following along in class.
 * [[Hajime]]
 * [[Kamaette]]
@@ -10,25 +8,25 @@ Terms that are critical for following along in class.
 * [[Rei]]
 * [[Yame]]
 
-### Novice (~nanakyuu-yonkyuu)
+## Novice terms
 Noncritical terms that are used frequently or benefit understanding.
 * [[Otegaini]]
 * [[Seiretsu]]
 * [[Youi]]
 
-### Intermediate (~sankyuu-ikkyuu)
+## Intermediate terms
 Additional terms needed for or expected of black belts.
 * [[Hai]]
 * [[Iie]]
 
-### Advanced (~shodan+)
+## Advanced terms
 Other terms used in our doujou.
 * [[Arigatou-[gozaimashita]]]
 * [[Mouichido, [itte]-kudasai]]
 * [[Mouichido, [yatte]-kudasai]]
 * [[Onegaishimasu]]
 
-### Other
+## Other terms
 Other terms not used in our doujou.
 * [[Ashi-o-kaete]]
 * [[Doumo]]
