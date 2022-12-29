@@ -1,4 +1,5 @@
-# Kumite 組手
+# Kumite 組手 (くみて)
+
 ### Sparring
 > Meeting hands
 
