@@ -1,7 +1,9 @@
 # Karate 空手
+
 ### Empty hand
 > Empty-handed
 
+からて
 * 空 kara (empty)
 * 手 te (hand)
 
