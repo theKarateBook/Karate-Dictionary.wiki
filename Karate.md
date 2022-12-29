@@ -5,4 +5,4 @@
 * 空 kara (empty)
 * 手 te (hand)
 
-One of the native martial arts of [[Okinawa]], which was modified and popularized in [[Japan]]. Karate focuses primarily on striking [[techniques|waza]].
+A traditional striking martial art originating from [[Okinawa]] and later refined in [[Japan]].
