@@ -1,4 +1,4 @@
-# General terminology
+## General terminology
 
 ### Beginner terms (~juunikyuu-hakkyuu)
 Terms that are critical for following along in class.
