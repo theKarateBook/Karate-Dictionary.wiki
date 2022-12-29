@@ -1,5 +1,5 @@
 # Katakana
-Katakana is a sound-based (phonetic) writing system that use characters called "kana" to sound out words similar to English's letters. The term translates to "fragmentary kana" since it was derived from fragments of more complex [[kanji]].
+Katakana is a sound-based (phonetic) writing system that uses characters called "kana" to sound out words similar to English's letters. The term translates to "fragmentary kana" since it was derived from fragments of more complex [[kanji]].
 
 Katakana is one of two primary phonetic writing systems used in Japan. The other is [[hiragana]]. Below is a simple introduction to the system.
 ## Katakana charts
