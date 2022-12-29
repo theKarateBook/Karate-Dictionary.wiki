@@ -1,4 +1,5 @@
-# Kihon 基本
+# Kihon 基本 (きほん)
+
 ### Basic(s)
 > Fundemental(s)
 
