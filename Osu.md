@@ -1,4 +1,5 @@
-# Osu 押す
+# Osu 押す (おす)
+
 ### Sir!
 > To endure
 
