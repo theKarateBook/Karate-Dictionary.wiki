@@ -5,7 +5,7 @@ Most kanji can be read (pronounced) in two different ways, either the "on'yomi" 
 
 Below is list of the 80 kanji taught to first-graders in Japan as an example.
 
-| **Kanji** | **On'yomi** | **Kun'yomi** | **Meaning**            |
+| **Kanji** | **On'yomi** | **Kun'yomi** | **English**            |
 |-----------|-------------|--------------|------------------------|
 | 一         | ichi, itsu  | hito         | one                    |
 | ニ         | ni, ji      | futa         | two                    |
