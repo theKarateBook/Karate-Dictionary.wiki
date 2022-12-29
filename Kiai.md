@@ -8,8 +8,8 @@
 A brief and powerful exhalation from the diaphragm.
 
 Uses of kiai include:
-- regulating [[kokyuu|breathing]]
+- regulating [[breathing|kokyuu]]
 - intimidating or startling opponents
 - expressing confidence
 - tightening the core in preparation to receive an attack. 
-- bringing spirit to [[renshuu|training]].
+- bringing spirit to [[training|renshuu]].
