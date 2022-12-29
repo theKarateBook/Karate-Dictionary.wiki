@@ -1,4 +1,4 @@
-# Kata 型
+# Kata 型 (かた)
 ### Form
 > Pattern
 
