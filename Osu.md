@@ -2,7 +2,7 @@
 ### Sir!
 > To endure
 
-* お (to push [through])
+* おす (to push [through])
 
 An expression used in martial arts to express greeting, acknowledgement, or respect.
 
