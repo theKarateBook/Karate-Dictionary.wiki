@@ -47,3 +47,17 @@ Other terms not used in our doujou.
 * [[Juushin]]
 * [[Za-rei]]
 * [[Kan-kyuu]]
+* [[Kiten]]
+* [[Kokyuu]]
+* [[Kousa]]
+* [[Kunshi-no-ken]]
+* [[Reishiki]]
+* [[Renzoku]]
+* [[Sensen-no-sen]]
+* [[Shin-shuku]]
+* [[Suri-ashi]]
+* [[Taido]]
+* [[Tanden]]*
+* [[Ugoki]]
+* [[Uke-no-go-gensoku]]*
+* [[Waki]]
