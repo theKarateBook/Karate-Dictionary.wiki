@@ -1,4 +1,4 @@
-# Gi 着
+# 着 (ぎ)
 ### Karate uniform
 > Uniform
 
