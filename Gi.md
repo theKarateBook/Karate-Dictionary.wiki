@@ -1,8 +1,7 @@
-# 着 (ぎ)
+# Gi 着 (ぎ)
 ### Karate uniform
 > Uniform
 
-ぎ
 * 着 gi (clothes)
 
 The uniform worn by [[karate practitioners|karateka]] while [[training|renshuu]]. The uniform consists of a [[jacket|uwagi]] and [[trowsers|zubon]] and is held together with a [[sash or belt|obi]].
