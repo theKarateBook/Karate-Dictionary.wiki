@@ -1,4 +1,4 @@
-# Kiai 気合
+# Kiai 気合 (きあい)
 ### Shout
 > Unified energy
 
