@@ -1,7 +1,7 @@
 # Hiragana
 Hiragana is a sound-based (phonetic) writing system that use characters called "kana" to sound out words similar to English's letters. The term translates to "simple kana" as a contrast to the complexity of [[kanji]].
 
-Hiragana is one of two primary phonetic writing systems used in Japan. The other is [[katanana]]. Below is a simple introduction to the system.
+Hiragana is one of two primary phonetic writing systems used in Japan. The other is [[katakana]]. Below is a simple introduction to the system.
 ## Hiragana charts
 ### Seion (unvoiced sounds)
 |         | **A**  | **I**   | **U**   | **E**  | **O**  |         | **Ya**  | **Yu** | **Yo** |
