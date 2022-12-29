@@ -1,6 +1,4 @@
-## General terminology
-
-### Beginner terms (~juunikyuu-hakkyuu)
+## Beginner terms
 Terms that are critical for following along in class.
 * [[Doujou]]
 * [[Gi]]
@@ -11,21 +9,21 @@ Terms that are critical for following along in class.
 * [[Kumite]]
 * [[Osu]]
 
-### Novice (~nanakyuu-yonkyuu)
+## Novice terms
 Noncritical terms that are used frequently or benefit understanding.
 * [[Bunkai]]
 * [[Dan]]
 * [[Ippon-kumite]]
 * [[Karateka]]
 
-### Intermediate (~sankyuu-ikkyuu)
+## Intermediate terms
 Additional terms needed for or expected of black belts.
 * [[Jiyuu-kumite]]
 * [[Ouyou]]
 * [[Shizen]]
 * [[Shoumen]]
 
-### Advanced (~shodan+)
+## Advanced terms
 Other terms used in our doujou.
 * [[Keiko]]
 * [[Obi]]
@@ -34,7 +32,7 @@ Other terms used in our doujou.
 * [[Waza]]
 * [[Sanbon-kumite]]
 
-### Other
+## Other terms
 Other terms not used in our doujou.
 * [[Anza]]
 * [[Doujou-kun]]
